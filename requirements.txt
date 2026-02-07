@@ -1,0 +1,10 @@
+torch
+transformers
+accelerate
+peft
+bitsandbytes
+safetensors
+fastapi
+uvicorn
+pydantic
+pyyaml

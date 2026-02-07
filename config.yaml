@@ -1,0 +1,18 @@
+base_model: "MBZUAI-Paris/Nile-Chat-4B"
+
+adapters:
+  sft: "adapters/sft"
+  dpo: "adapters/dpo"
+
+prompting:
+  system: "أنت مساعد ذكي وودود. رد باللهجة المصرية وبشكل واضح ومفيد."
+  # If True, uses tokenizer.apply_chat_template when available
+  use_chat_template: true
+
+generation:
+  max_new_tokens: 120
+  do_sample: true
+  temperature: 0.7
+  top_p: 0.9
+  repetition_penalty: 1.1
+
